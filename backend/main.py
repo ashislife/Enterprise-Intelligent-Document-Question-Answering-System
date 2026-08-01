@@ -23,7 +23,6 @@ from backend.auth import (
     hash_password,
     verify_password,
 )
-from backend.database import get_db
 from backend.models import Document, User
 from backend.schemas import (
     LoginRequest,

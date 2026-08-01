@@ -20,7 +20,7 @@ import { useToast } from "./ToastNotification";
 import SearchChats from "./SearchChats";
 import StorageProgress from "./StorageProgress";
 import ConfirmDeleteModal from "./ConfirmDeleteModal";
-import { timeAgo } from "../services/storageService";
+import { formatRelativeTime } from "../services/storageService";
 
 const initialsOf = (name = "") =>
   name
@@ -243,7 +243,7 @@ export default function Sidebar({ mobileOpen = false, onMobileClose }) {
                   </span>
                   <span className="block font-mono text-[9.5px] text-faint">
                     {chat.isStarred ? "★ " : ""}
-                    {timeAgo(chat.updatedAt)} · {chat.attachedDocumentIds.length} doc
+                    {formatRelativeTime(chat.updatedAt)} · {chat.attachedDocumentIds.length} doc
                     {chat.attachedDocumentIds.length === 1 ? "" : "s"}
                   </span>
                 </span>

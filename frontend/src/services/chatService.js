@@ -1,10 +1,10 @@
 import * as api from "./api";
-import { subscribe, notify } from "./storageService";
+import { parseBackendTimestamp, subscribe, notify } from "./storageService";
 
 export { subscribe };
 let chats = [];
 
-const timestamp = (value) => value ? new Date(value).getTime() : Date.now();
+const timestamp = (value) => parseBackendTimestamp(value)?.getTime() ?? Date.now();
 const normalizeSources = (sources = []) => sources.map((source) => ({
   ...source, page: source.page ?? source.pageNumber, snippet: source.snippet ?? source.excerpt,
 }));
@@ -13,7 +13,7 @@ const normalizeChat = (chat) => ({
   isStarred: chat.isStarred ?? chat.is_starred ?? false,
   attachedDocumentIds: chat.attachedDocumentIds ?? (chat.documents || []).map((doc) => doc.id),
   createdAt: chat.createdAt ?? timestamp(chat.created_at),
-  updatedAt: chat.updatedAt ?? timestamp(chat.updated_at),
+  updatedAt: chat.updatedAt ?? timestamp(chat.updated_at ?? chat.created_at),
   messages: (chat.messages || []).map((message) => ({
     ...message, createdAt: message.createdAt ?? message.created_at,
   })),
