@@ -1,0 +1,36 @@
+[
+  {
+    "id": "doc-c79329f43ba7",
+    "name": "cv(unit1).pdf",
+    "type": "pdf",
+    "size": "16.1 MB",
+    "sizeBytes": 16866141,
+    "pages": 71,
+    "chunks": 212,
+    "uploadDate": "2026-07-31 19:15",
+    "uploadedAt": 1785505521832,
+    "updatedDate": "2026-07-31 19:15",
+    "owner": "Current User",
+    "status": "ready",
+    "questionsAsked": 0,
+    "summary": "Course Code: CST-422 Course Name: Computer Vision Course File Page 53 Lecture Notes UNIT-1: Introduction to Computer Vision Introduction to Computer Vision Definition of computer vision: Computer vision is a multidisciplinary field that foc",
+    "category": "General"
+  },
+  {
+    "id": "doc-ea50af88954c",
+    "name": "computer vision unit 2.pdf",
+    "type": "pdf",
+    "size": "0.8 MB",
+    "sizeBytes": 804724,
+    "pages": 18,
+    "chunks": 25,
+    "uploadDate": "2026-07-31 18:54",
+    "uploadedAt": 1785504281687,
+    "updatedDate": "2026-07-31 18:54",
+    "owner": "Current User",
+    "status": "ready",
+    "questionsAsked": 0,
+    "summary": "Introduction to Machine Learning for Computer Vision 1. What is Computer Vision? Computer Vision (CV) is a technology that allows computers to see, understand, and interpret images and videos, similar to how humans do. For example: \uf0b7 When y",
+    "category": "General"
+  }
+]
