@@ -3,6 +3,7 @@ import uuid
 from datetime import datetime
 from pathlib import Path
 from backend.chat_routes import router as chat_router
+from backend.database import Base, engine, get_db
 
 from fastapi import (
     Depends,
@@ -46,6 +47,7 @@ app = FastAPI(
     title="Enterprise Intelligent Document Question Answering System API",
     version="1.0.0",
 )
+Base.metadata.create_all(bind=engine)
 
 app.add_middleware(
     CORSMiddleware,
